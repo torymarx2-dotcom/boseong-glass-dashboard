@@ -1077,9 +1077,12 @@ function cellValue(c) {
 function gvizToObjects(table) {
   var rows = (table && table.rows) || [];
   if (!rows.length) return [];
-  var header = (rows[0].c || []).map(function (c) { return str(cellValue(c)); });
+  var cols = (table && table.cols) || [];
+  var colLabels = cols.map(function (c) { return str(c && c.label); });
+  var useCols = Number(table && table.parsedNumHeaders) > 0 || colLabels.some(function (l) { return !!l; });
+  var header = useCols ? colLabels : (rows[0].c || []).map(function (c) { return str(cellValue(c)); });
   var out = [];
-  for (var i = 1; i < rows.length; i++) {
+  for (var i = (useCols ? 0 : 1); i < rows.length; i++) {
     var cells = rows[i].c || [];
     var obj = {}, has = false;
     for (var j = 0; j < header.length; j++) {
