@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광주보성자동차유리 · 피클 입력 안내 가이드</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --text: #18202a;
+    --muted: #5a6577;
+    --border: #e2e8f0;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --code-bg: #0f172a;
+    --code-fg: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.68;
+    font-size: 16px;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255,255,255,0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .nav-links {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-btn {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .nav-btn.primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  main {
+    max-width: 860px;
+    margin: 20px auto 60px;
+    padding: 24px 20px 36px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  }
+  @media (max-width: 640px) {
+    main {
+      margin: 0;
+      border-radius: 0;
+      border-left: none;
+      border-right: none;
+      padding: 18px 15px 40px;
+    }
+  }
+  h1 { font-size: 24px; line-height: 1.35; margin: 0 0 12px; }
+  h2 {
+    font-size: 20px;
+    margin: 34px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-soft);
+  }
+  h3 { font-size: 17px; margin: 22px 0 8px; color: #1e293b; }
+  h4 { font-size: 15px; margin: 16px 0 6px; color: var(--muted); }
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0 12px; padding-left: 22px; }
+  li { margin: 5px 0; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 28px 0; }
+  code {
+    background: #f1f5f9;
+    color: #0f172a;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    word-break: break-word;
+  }
+  blockquote {
+    margin: 14px 0;
+    padding: 12px 14px;
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    color: #1e3a8a;
+  }
+  blockquote p { margin: 4px 0; }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 14px 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    min-width: 460px;
+  }
+  th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: #f8fafc;
+    font-weight: 700;
+    color: #334155;
+    white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: none; }
+  .code-wrap {
+    margin: 14px 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #1e293b;
+    background: var(--code-bg);
+  }
+  .code-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: #1e293b;
+    color: #cbd5e1;
+    font-size: 12px;
+  }
+  .copy-btn {
+    border: none;
+    background: #2563eb;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .copy-btn.copied { background: #16a34a; }
+  pre {
+    margin: 0;
+    padding: 14px;
+    overflow-x: auto;
+    color: var(--code-fg);
+    font-size: 13.5px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  pre code {
+    background: transparent;
+    color: inherit;
+    padding: 0;
+    font-size: inherit;
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">📘 보성자동차유리 · 피클 입력 가이드</div>
+      <nav class="nav-links">
+        <a class="nav-btn primary" href="./">📊 업무현황판 열기</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1 id="sec-0">📘 광주보성자동차유리 — 피클로 업무일지 입력하기</h1>
+<p>대상: 작업자 <strong>영웅 · 승근</strong> / 총괄 관리자 <strong>땅뚜</strong>(안상수 님)</p>
+<p>기준: 기획서 v1.2 · 사용설명서 v1.2 · Apps Script v1.3 · 작성 2026-12-01 (개발자·옵저버 임낙규)</p>
+<blockquote>
+<p><strong>작업자는 현황판에 로그인하지 않습니다.</strong> 자기 피클에게 말하면 피클이 땅뚜에게 전하고, 땅뚜가 시트에 기록합니다.</p>
+</blockquote>
+<p>현황판 주소: https://torymarx2-dotcom.github.io/boseong-glass-dashboard/</p>
+<hr>
+<h2 id="sec-8">0. 3줄 요약 (작업자용)</h2>
+<ol>
+<li><strong>한 번만</strong> 자기 피클에게 2장의 규칙 문장을 붙여넣는다.</li>
+<li>그다음부터는 <strong>&quot;오늘 ○○ 12가3456 앞유리 갈았어&quot;</strong> 처럼 말만 한다.</li>
+<li>기록은 피클이 알아서 정리해 넣고, <strong>&quot;기록 완료 …&quot;</strong> 한 줄로 답이 온다. 빠진 게 있으면 <strong>한 번만</strong> 되묻는다.</li>
+</ol>
+<hr>
+<h2 id="sec-15">1. 한눈에 보는 구조 &amp; 본인인증 원리</h2>
+<h3 id="sec-16">1-1. 흐름</h3>
+<div class="code-wrap">
+  <div class="code-bar">
+    <span class="code-lang">text</span>
+    <button class="copy-btn" type="button" onclick="copyCode('code-1', this)">📋 복사하기</button>
+  </div>
+  <pre id="code-1"><code>[영웅 님]  &quot;오늘 첨단현대 11버2233 앞유리 갈았어&quot;
+    │  말로 부탁
+    ▼
+[영웅 님 피클]  표준 형식으로 정리 → 땅뚜(@ahnsangsu1)에게 전언
+    │  피클끼리 대화 — 이때 보낸 사람의 피클 핸들(@…)이 함께 간다
+    ▼
+[땅뚜]  &#x27;직원명단_권한&#x27; 탭에서 핸들 대조 → 작성자 &#x27;영웅&#x27; 확인
+    │  확인된 이름만 작성자로 인정
+    ▼
+[업무일지 시트]  2026-12-01 · 일지 · 첨단현대서비스 · 11버2233 · 전면유리 교체 · 작성자 영웅
+    │
+    ▼
+[현황판]  달력에 표시 (작업자는 &#x27;시트 새로고침&#x27;을 눌러 확인)</code></pre>
+</div>
+<h3 id="sec-18">1-2. 왜 로그인도 PIN도 없이 &#x27;본인&#x27;이 확인되나</h3>
+<ul>
+<li>피클은 <strong>사람마다 계정이 하나</strong>이고, 피클끼리 대화할 때 <strong>보낸 사람의 핸들이 자동으로 붙습니다</strong>. 그래서 &quot;누구세요?&quot;를 따로 물을 필요가 없습니다.</li>
+<li>시트의 <strong><code>직원명단_권한</code></strong> 탭이 <strong>핸들 → 이름 대조표</strong>입니다. 표에 있는 핸들로 온 전언만 그 이름의 기록으로 인정하고, <strong>표에 없거나 다른 사람 핸들이면 기록하지 않습니다.</strong></li>
+<li>즉 <strong>&#x27;내 피클 계정&#x27;이 곧 사원증</strong>입니다. 외울 비밀번호도, 웹에 들어갈 일도 없습니다.</li>
+</ul>
+<h3 id="sec-24">1-3. 안전장치는 세 겹</h3>
+<div class="table-wrap"><table><thead><tr>
+<th>겹</th>
+<th>무엇을 막나</th>
+<th>어디에 있나</th>
+</tr></thead><tbody>
+<tr>
+<td>① 핸들 대조</td>
+<td>남의 이름으로 기록 넣기</td>
+<td><code>직원명단_권한</code> 탭 ↔ 발신 피클 핸들</td>
+</tr>
+<tr>
+<td>② 권한 검사</td>
+<td>남의 기록 수정·삭제</td>
+<td>서버가 작성자 본인 또는 총괄(땅뚜)일 때만 반영</td>
+</tr>
+<tr>
+<td>③ 그림자 보존</td>
+<td>실수로 지운 기록 소실</td>
+<td>삭제해도 <code>상태=deleted</code> + <code>그림자_삭제로그</code>에 원문·삭제자·삭제시각</td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-46">1-4. 정직하게 알아 둘 한계</h3>
+<ul>
+<li><strong>핸들이 곧 신분증</strong>입니다. 내 폰·내 계정을 다른 사람이 쓰면 그 사람이 내 이름으로 기록할 수 있습니다. 피클 계정은 각자만 쓰고, 폰 잠금을 걸어 두세요.</li>
+<li>현황판 웹 화면의 관리자 잠금은 <strong>화면 잠금</strong>입니다. 실제 통제는 위 ①②(시트·서버 권한)에서 합니다.</li>
+<li>그래서 <strong>관리자 키와 접속 키는 총괄·개발자만</strong> 알고, 작업자에게는 전달하지 않습니다.</li>
+</ul>
+<h3 id="sec-52">1-5. 누가 무엇을 할 수 있나</h3>
+<div class="table-wrap"><table><thead><tr>
+<th>사람</th>
+<th>입력</th>
+<th>수정·삭제</th>
+<th>그림자 복구</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>영웅 · 승근</strong></td>
+<td>자기 피클로 자기 기록 입력</td>
+<td><strong>자기가 쓴 기록만</strong> (날짜 제한 없음)</td>
+<td>✗</td>
+</tr>
+<tr>
+<td><strong>땅뚜</strong> (총괄)</td>
+<td>자기 기록 입력 + 작업자 전언 접수</td>
+<td><strong>모든 기록</strong></td>
+<td>○ (총괄만)</td>
+</tr>
+<tr>
+<td>임낙규 (개발자·옵저버)</td>
+<td>✗</td>
+<td>✗</td>
+<td>✗ (조회·이력 열람만)</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="sec-79">2. 최초 1회 세팅 (1분 온보딩)</h2>
+<h3 id="sec-80">2-1. 준비물</h3>
+<ul>
+<li>휴대폰 + 피클 앱 (앱스토어/플레이스토어 &#x27;Pickle&#x27;)</li>
+<li>땅뚜의 핸들: <strong><code>@ahnsangsu1</code></strong></li>
+</ul>
+<h3 id="sec-85">2-2. 3단계</h3>
+<p><strong>① 앱 설치 · 내 계정으로 로그인</strong></p>
+<p>내 폰, 내 계정으로만. (두 사람이 한 계정을 같이 쓰면 신분이 섞입니다.)</p>
+<p><strong>② 땅뚜를 연락처에 추가</strong></p>
+<p>메뉴(왼쪽 위) → <strong>Contacts</strong> → 오른쪽 위 <strong>Add contact</strong> → <strong>Search Pickle ID</strong> → <code>@ahnsangsu1</code> 입력 → 이름은 <code>땅뚜(보성 총괄)</code> 처럼 알아보기 쉽게 → 저장.</p>
+<p>(예전에 말하던 &#x27;친구 추가&#x27;가 지금 앱에서는 <strong>연락처 저장</strong>입니다.)</p>
+<ul>
+<li>공유 수준(Sharing level)은 <strong>기본값 그대로</strong> 두셔도 됩니다. 업무일지에 필요한 건 작업 정보뿐이라 개인정보를 열 이유가 없습니다.</li>
+<li>연락처 저장은 상대에게 알림이 가지 않습니다.</li>
+</ul>
+<p><strong>③ 내 핸들을 땅뚜에게 알리기</strong></p>
+<p>메뉴 → <strong>Contacts</strong> → 오른쪽 위 <strong>Add contact</strong> 시트 안에 <strong>내 Pickle ID와 QR</strong>이 있습니다. (My Pickle 탭 → <strong>My account</strong> → <strong>Pickle ID</strong>에서도 확인 가능)</p>
+<p><code>@내핸들</code>을 땅뚜에게 카톡으로 한 줄 보내면 끝입니다. 땅뚜가 <code>직원명단_권한</code> 탭에 입력합니다.</p>
+<blockquote>
+<p><strong>중요(양방향):</strong> 피클은 <strong>상대가 나를 연락처에 저장했을 때만</strong> 답합니다. 그래서 ③이 꼭 필요합니다. 땅뚜 쪽에서 나를 저장하기 전에는 내 전언이 <strong>답 없이 대기</strong>합니다(거절이 아닙니다 — 저장되는 순간 밀린 전언이 한꺼번에 처리됩니다).</p>
+<p>더 간단한 방법: <strong>땅뚜가 보낸 초대 링크로 가입</strong>하면 양쪽 연락처에 자동으로 저장됩니다. 이미 가입했다면 위 ②③으로 하면 됩니다.</p>
+</blockquote>
+<h3 id="sec-102">2-3. 내 피클에게 붙여넣을 규칙 (한 번만)</h3>
+<p>아래 블록을 <strong>통째로 복사</strong>해 내 피클과의 채팅방에 붙여넣으세요. 이름은 피클이 처음 한 번 물어보면 <code>영웅</code> 또는 <code>승근</code>이라고 답하면 됩니다.</p>
+<div class="code-wrap">
+  <div class="code-bar">
+    <span class="code-lang">text</span>
+    <button class="copy-btn" type="button" onclick="copyCode('code-2', this)">📋 복사하기</button>
+  </div>
+  <pre id="code-2"><code>[보성자동차유리 업무일지 — 내 규칙으로 기억해 둬]
+
+1. 너는 내 업무를 정리해서 &#x27;땅뚜&#x27;(@ahnsangsu1, 안상수 님의 피클)에게 전언으로 보내는 담당이야.
+   시트에 직접 쓰지 말고, 항상 땅뚜에게 보내서 기록해 달라고 해.
+
+2. 내가 업무를 말하면 네 가지 중 하나로 분류해.
+   - 업무일지: 이미 끝난 시공
+   - 예약작업: 앞으로 할 약속(미래 날짜)
+   - 업무전달: 다른 사람에게 넘기는 일
+   - 날짜별 메모: 그날의 특이사항·공지
+
+3. 필수값을 채워. 없으면 절대 지어내지 말고, 빠진 것만 딱 한 번 짧게 물어봐.
+   한 번 물은 뒤에도 모르면 &quot;○○ 확인되면 기록할게&quot;라고 하고 땅뚜에게 보내지 마.
+   - 업무일지·예약: 날짜, 거래처명, 차량번호, 작업내용
+   - 업무전달: 받는이, 전달내용 (관련 거래처·차량이 있으면 함께)
+   - 날짜별 메모: 날짜, 내용
+
+4. 표기 규칙
+   - 날짜: 2026-12-01 처럼. &quot;오늘·내일·어제&quot;는 오늘 날짜 기준으로 계산해.
+   - 거래처명: 정식 상호 그대로. 줄임말·별명 금지.
+   - 차량번호: 띄어쓰기·하이픈 없이. 예) 11버2233
+   - 작업내용: 시공명 + 부위를 1~2줄로. 예) 전면유리 교체, 운전석 측면유리 교체
+   - 금액·보험사·재고·인계 사항은 메모로.
+   - 작성자: 항상 나(내 이름). 내 이름을 아직 모르면 처음 한 번만 물어봐.
+
+5. 땅뚜에게는 아래 형식 그대로, 한 건씩 보내.
+   [보성-업무일지]
+   종류: 업무일지
+   날짜: 2026-12-01
+   거래처: 첨단현대서비스
+   차량: 11버2233
+   작업: 전면유리 교체
+   메모: 보험 접수 완료
+   작성자: (내 이름)
+
+   [보성-업무전달]
+   종류: 업무전달
+   날짜: 2026-12-02
+   받는이: 승근
+   관련: 수완지프 90마2468
+   전달내용: 인수증 챙기기
+   작성자: (내 이름)
+
+   [보성-메모]
+   종류: 날짜별메모
+   날짜: 2026-12-03
+   내용: 오후 유리 재고 입고
+   작성자: (내 이름)
+
+6. 보낸 뒤 땅뚜의 회신을 기다려서 나에게 한 줄로 알려줘.
+   (&quot;기록 완료: 12/1 첨단현대서비스 11버2233 전면유리 교체&quot;)
+   회신이 아직 없으면 &quot;땅뚜 확인 중&quot;이라고만 말해. 기록됐다고 먼저 말하지 마.
+
+7. 수정·삭제는 내가 쓴 것만 요청해. 날짜+차량번호+작업내용으로 대상을 짚어서 보내고,
+   새 기록을 만들지 말고 &#x27;수정 요청&#x27; 또는 &#x27;삭제 요청&#x27;이라고 분명히 적어.
+
+8. 같은 날짜+차량번호+작업내용이 이미 있으면 새로 만들지 말고
+   &quot;이미 기록돼 있어. 수정할까?&quot;라고 먼저 물어봐.
+
+9. 예약이 끝났다고 하면 그 예약 건을 &#x27;일지&#x27;로 바꾸는 수정 요청을 보내(날짜는 실제 시공일로).
+
+10. 하지 말 것: 차량번호·상호 지어내기, 남의 이름으로 보내기, 땅뚜 확인 없이 기록됐다고 말하기,
+    집 주소·연락처·건강 같은 개인정보 덧붙이기.
+
+11. 이 규칙은 계속 기억해 두고, 내가 다시 말하지 않아도 똑같이 적용해.</code></pre>
+</div>
+<h3 id="sec-105">2-4. 세팅 확인</h3>
+<ol>
+<li><strong>&quot;규칙 확인해줘&quot;</strong> → 피클이 위 11줄을 요약해 주면 정상.</li>
+<li>첫 기록은 <strong>실제 업무 1건</strong>으로: &quot;오늘 ○○ 12가3456 앞유리 했어&quot;</li>
+<li>피클이 보낸 형식 → 땅뚜 회신 → <strong>&quot;기록 완료 …&quot;</strong> 한 줄이 오면 세팅 끝.</li>
+<li>현황판을 열어 <strong><code>시트 새로고침</code></strong> → 오늘 날짜 칸에 그 건이 보이는지 확인.</li>
+</ol>
+<hr>
+<h2 id="sec-113">3. 일상 사용법 — 이렇게 말하면 돼요</h2>
+<h3 id="sec-114">3-1. 기본은 3단계</h3>
+<p>말한다 → 피클이 정리해서 땅뚜에게 전언 → <strong>&quot;기록 완료 …&quot;</strong> 한 줄 회신 → 현황판에 표시.</p>
+<h3 id="sec-116">3-2. 상황별 실전 예시</h3>
+<div class="table-wrap"><table><thead><tr>
+<th>상황</th>
+<th>이렇게 말하면</th>
+<th>시트에 남는 것</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>시공 끝냄</strong></td>
+<td>&quot;오늘 첨단현대 11버2233 앞유리 갈았어. 보험 접수했대.&quot;</td>
+<td><code>2026-12-01</code> · 일지 · 첨단현대서비스 · 11버2233 · 전면유리 교체 · 메모 보험 접수 완료 · 작성자 나</td>
+</tr>
+<tr>
+<td><strong>내일 예약</strong></td>
+<td>&quot;내일 오전 9시 수완지프 90마2468 앞유리 예약 잡아줘. 부품 미리 준비해줘.&quot;</td>
+<td><code>2026-12-02</code> · <strong>예약</strong> · 수완지프 · 90마2468 · 전면유리 교체 예약 · 메모 오전 9시 입고 · 부품 준비</td>
+</tr>
+<tr>
+<td><strong>업무 넘김</strong></td>
+<td>&quot;승근이한테 내일 수완지프 90마2468 인수증 챙기라고 전해줘.&quot;</td>
+<td>업무전달 · 보낸이 나 → 받는이 승근 · 관련 수완지프 90마2468 · 전달내용 인수증 챙기기 · 상태 <strong>대기</strong></td>
+</tr>
+<tr>
+<td><strong>날짜 메모</strong></td>
+<td>&quot;12월 3일 메모 남겨줘. 오후에 유리 재고 입고, 사무실 자리 옮김.&quot;</td>
+<td><code>2026-12-03</code> · 날짜별메모 · 오후 유리 재고 입고 · 사무실 자리 이동</td>
+</tr>
+<tr>
+<td><strong>예약 → 시공 완료</strong></td>
+<td>&quot;어제 예약한 수완지프 90마2468 오늘 했어.&quot;</td>
+<td>그 예약 건을 <strong>일지로 바꾸고</strong> 날짜를 실제 시공일로, 작업내용에 결과 반영</td>
+</tr>
+<tr>
+<td><strong>내 기록 수정</strong></td>
+<td>&quot;어제 넣은 78라5678 건, 작업내용을 운전석 측면유리 교체로 고쳐줘.&quot;</td>
+<td>원본 행을 고침(새 줄 안 만듦) + 수정자·수정시각 갱신</td>
+</tr>
+<tr>
+<td><strong>잘못 넣은 것 삭제</strong></td>
+<td>&quot;12월 1일 한성카센터 12가3456 건 잘못 넣었어. 지워줘.&quot;</td>
+<td>지우지 않고 <code>삭제됨</code>으로 바꿔 <strong>그림자에 보존</strong> (삭제자·삭제시각 남음)</td>
+</tr>
+<tr>
+<td><strong>업무전달 진행</strong></td>
+<td>&quot;승근이한테 넘긴 인수증 건 확인했다고 해줘.&quot; / &quot;그 건 완료야.&quot;</td>
+<td>업무전달 상태 <code>대기</code> → <strong>확인</strong> → <strong>완료</strong></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-163">3-3. 필수 항목이 빠졌을 때 — 피클은 추측하지 않습니다</h3>
+<ul>
+<li>빠진 항목만 <strong>딱 한 번</strong> 짧게 되묻습니다.</li>
+<li>예: &quot;차량번호가 빠졌습니다. 번호만 알려주세요.&quot;</li>
+<li>예: &quot;거래처명을 정식 상호로 알려주세요. (예: 첨단현대서비스)&quot;</li>
+<li>한 번 물은 뒤에도 모르면 <strong>기록을 만들지 않고 보류</strong>합니다. (&quot;차량번호 확인되면 기록할게&quot;)</li>
+<li><strong>없는 번호를 지어내지 않습니다.</strong> 나중에 알게 되면 그때 다시 말하면 됩니다.</li>
+</ul>
+<h3 id="sec-171">3-4. 복붙용 한 줄 템플릿</h3>
+<div class="code-wrap">
+  <div class="code-bar">
+    <span class="code-lang">text</span>
+    <button class="copy-btn" type="button" onclick="copyCode('code-3', this)">📋 복사하기</button>
+  </div>
+  <pre id="code-3"><code>오늘 (거래처) (차량번호) (작업) 했어. 메모: (선택)
+(날짜) (시간) (거래처) (차량번호) (작업) 예약 잡아줘
+(받는이)한테 (날짜) (거래처/차량번호) (할 일) 전해줘
+(날짜) 메모: (내용)
+(날짜) (차량번호) 건 작업내용을 (새 내용)으로 고쳐줘
+(날짜) (차량번호) 건 잘못 넣었어. 지워줘</code></pre>
+</div>
+<h3 id="sec-173">3-5. 말할 때 요령</h3>
+<ul>
+<li><strong>차량번호는 또박또박 한 번에</strong> — &quot;11버2233&quot;. 끊기면 피클이 되묻습니다.</li>
+<li><strong>거래처는 정식 상호로</strong> — &quot;현대&quot;가 아니라 &quot;첨단현대서비스&quot;.</li>
+<li><strong>금액·보험사는 메모로</strong> — &quot;보험은 삼성화재, 32만원&quot;처럼 덧붙이면 메모에 들어갑니다.</li>
+<li><strong>급하면 짧게</strong> — &quot;오늘 한성카센터 12가3456 후면유리 했어&quot;면 충분합니다.</li>
+</ul>
+<h3 id="sec-180">3-6. 수정·삭제는 내 것만</h3>
+<ul>
+<li><strong>내가 쓴 기록</strong>: 마감 시간 없이 언제든, 다른 날짜 것도 수정·삭제 요청 가능.</li>
+<li><strong>남의 기록</strong>: 조회만 됩니다. 고칠 일이 있으면 그 사람이나 총괄(땅뚜)에게 말합니다.</li>
+<li><strong>삭제해도 사라지지 않습니다.</strong> 화면에서는 숨겨지고 총괄만 그림자에서 원문·삭제자·삭제시각을 봅니다. 실수로 지웠으면 총괄에게 복구를 부탁하세요(복구는 총괄만).</li>
+</ul>
+<hr>
+<h2 id="sec-187">4. 총괄 관리자(땅뚜) — 수신·반영 프로토콜</h2>
+<p>작업자 피클이 전언을 보냈을 때 땅뚜가 따르는 기준입니다. 아래 4-6 프롬프트를 땅뚜 비서에게 <strong>한 번</strong> 붙여넣으면 이 절차가 굳습니다.</p>
+<h3 id="sec-189">4-1. 처리 순서 (6단계)</h3>
+<ol>
+<li><strong>수신</strong> — <code>[보성-업무일지]</code> / <code>[보성-업무전달]</code> / <code>[보성-메모]</code> 형식이면 접수. 형식이 없어도 내용이 업무 기록이면 같은 절차로 정리.</li>
+<li><strong>발신자 확인</strong> — 대화 상대의 <strong>피클 핸들</strong>을 <code>직원명단_권한</code> 탭의 <code>피클핸들</code> 열과 대조 → 이름 확인 + <code>작성권한 = Y</code> 확인.</li>
+<li><strong>필수값 검사</strong> — 업무일지·예약: <code>날짜</code>·<code>거래처명</code>·<code>차량번호</code>·<code>작업내용</code> / 업무전달: <code>받는이</code>·<code>전달내용</code> / 메모: <code>날짜</code>·<code>내용</code>. 빠지면 그 항목만 1회 되묻고, 추측해서 채우지 않는다.</li>
+<li><strong>작업 판정</strong> — 신규 / 수정 / 삭제 / 상태변경 / 복구 중 무엇인지 확정. (신규인데 같은 <code>날짜+차량번호+작업내용</code>이 있으면 수정 의사부터 확인)</li>
+<li><strong>권한 확인</strong> — 수정·삭제는 <strong>그 기록의 작성자 본인 또는 총괄(땅뚜)</strong>일 때만. 아니면 거절 회신.</li>
+<li><strong>반영 후 회신</strong> — 시트에 반영하고 작업자에게 <strong>한 줄</strong> 회신. (4-4 형식)</li>
+</ol>
+<h3 id="sec-198">4-2. 발신자 검증 기준 — 기록해도 되는가</h3>
+<div class="table-wrap"><table><thead><tr>
+<th>발신 핸들</th>
+<th><code>작성권한</code></th>
+<th>판정</th>
+</tr></thead><tbody>
+<tr>
+<td>표의 핸들과 일치 (전언의 이름도 같음)</td>
+<td><code>Y</code></td>
+<td><strong>기록</strong> (작성자 = 표의 이름)</td>
+</tr>
+<tr>
+<td>표에 있으나 이름이 다름</td>
+<td>—</td>
+<td><strong>보류</strong> — 핸들과 이름이 어긋남. 안상수 님께 확인</td>
+</tr>
+<tr>
+<td>표에 없음(미등록)</td>
+<td>—</td>
+<td><strong>보류</strong> — &quot;등록된 핸들과 달라 기록을 보류했어요&quot; 회신 + 안상수 님께 보고</td>
+</tr>
+<tr>
+<td><code>피클핸들</code>이 비어 있음</td>
+<td><code>Y</code></td>
+<td><strong>보류</strong> — 표에 핸들을 먼저 채워 달라고 안내</td>
+</tr>
+<tr>
+<td>땅뚜 자신(안상수 님)</td>
+<td><code>Y</code></td>
+<td><strong>기록</strong> (작성자 = 땅뚜)</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>이름은 절대 추측해서 넣지 않는다.</strong> 전언 본문의 &quot;작성자: 영웅&quot;은 참고일 뿐이고, 기준은 <strong>표와 핸들</strong>이다.</li>
+<li>같은 사람이 다른 폰·다른 계정으로 보내면 핸들이 다르므로 <strong>미등록으로 보류</strong>가 정상이다. (핸들을 바꾼 경우 표를 갱신)</li>
+</ul>
+<h3 id="sec-234">4-3. 시트 반영 규칙 (탭·값을 바꾸지 않는다)</h3>
+<p><strong>업무일지 탭</strong> — <code>일지ID</code> · <code>구분</code> · <code>날짜</code> · <code>작성자</code> · <code>거래처명</code> · <code>차량번호</code> · <code>작업내용</code> · <code>메모</code> · <code>상태</code> · <code>작성시각</code> · <code>수정자</code> · <code>수정시각</code> · <code>삭제자</code> · <code>삭제시각</code></p>
+<div class="table-wrap"><table><thead><tr>
+<th>항목</th>
+<th>값</th>
+</tr></thead><tbody>
+<tr>
+<td><code>구분</code></td>
+<td><code>일지</code>(끝난 시공) 또는 <code>예약</code>(미래 약속) — <strong>둘 중 하나만</strong>. <code>완료</code>는 구분이 아니라 업무전달의 상태값</td>
+</tr>
+<tr>
+<td><code>상태</code></td>
+<td><code>active</code> (삭제 시 <code>deleted</code>)</td>
+</tr>
+<tr>
+<td><code>일지ID</code></td>
+<td><code>J</code>(일지) · <code>R</code>(예약) + 날짜 8자리 + <code>-001</code> → <code>J20261201-001</code>, <code>R20261202-001</code></td>
+</tr>
+<tr>
+<td><code>작성시각</code></td>
+<td><code>YYYY-MM-DD HH:MM</code> (한국 시간)</td>
+</tr>
+<tr>
+<td><code>수정</code></td>
+<td>원본 행을 고치고 <code>수정자</code>·<code>수정시각</code> 갱신, <strong>작성자는 그대로</strong></td>
+</tr>
+<tr>
+<td><code>삭제</code></td>
+<td>행을 지우지 않고 <code>상태=deleted</code>, <code>삭제자</code>·<code>삭제시각</code> 기록</td>
+</tr>
+</tbody></table></div>
+<p><strong>업무전달 탭</strong> — <code>전달ID</code> · <code>날짜</code> · <code>보낸이</code> · <code>받는이</code> · <code>관련차량/거래처</code> · <code>전달내용</code> · <code>상태</code> · <code>작성시각</code> · <code>수정자</code> · <code>수정시각</code> · <code>삭제자</code> · <code>삭제시각</code></p>
+<div class="table-wrap"><table><thead><tr>
+<th>항목</th>
+<th>값</th>
+</tr></thead><tbody>
+<tr>
+<td><code>상태</code></td>
+<td><code>대기</code> → <code>확인</code> → <code>완료</code> (그 밖의 값은 쓰지 않음)</td>
+</tr>
+<tr>
+<td><code>전달ID</code></td>
+<td><code>H20261202-001</code></td>
+</tr>
+<tr>
+<td><code>보낸이</code></td>
+<td>검증된 이름 (전언에 적힌 받는이를 <code>받는이</code>에 — 땅뚜·영웅·승근 중)</td>
+</tr>
+<tr>
+<td>상태 변경</td>
+<td>보낸이·받는이·총괄이 변경 가능, <code>수정자</code>·<code>수정시각</code> 갱신</td>
+</tr>
+</tbody></table></div>
+<p><strong>날짜별메모 탭</strong> — <code>메모ID</code> · <code>날짜</code> · <code>작성자</code> · <code>메모내용</code> · <code>상태</code> · <code>작성시각</code> · <code>수정자</code> · <code>수정시각</code> · <code>삭제자</code> · <code>삭제시각</code></p>
+<p>(<code>메모ID</code> = <code>M20261203-001</code>, <code>메모내용</code>은 필수)</p>
+<p><strong>삭제할 때 <code>그림자_삭제로그</code>에 한 줄</strong> — <code>원본탭</code> · <code>항목ID</code> · <code>날짜</code> · <code>원작성자</code> · <code>원본내용요약</code> · <code>삭제자</code> · <code>삭제시각</code> · <code>복구여부</code> = <code>N</code></p>
+<p><strong>복구(총괄만)</strong> — <code>상태</code>를 <code>active</code>로 되돌리고, 업무전달은 <strong><code>대기</code>로</strong> 되돌린다(이전 상태를 따로 저장하지 않음). <code>삭제자</code>·<code>삭제시각</code>은 비우고 <code>수정자</code>·<code>수정시각</code>을 남기며, 로그의 <code>복구여부</code>를 <code>Y</code>로 바꾼다.</p>
+<ul>
+<li>예약은 <strong>미래 날짜에만</strong> 둔다. 지난 날짜의 <code>예약</code>은 남기지 않고, 실제 시공이 끝나면 <code>구분=일지</code> + 날짜를 실제 시공일로 바꾼다.</li>
+<li>시트 열 <strong>이름과 순서, 탭 이름</strong>을 바꾸지 않는다(화면·서버가 이름으로 찾는다).</li>
+</ul>
+<h3 id="sec-295">4-4. 회신 문구 (작업자에게 한 줄)</h3>
+<div class="table-wrap"><table><thead><tr>
+<th>상황</th>
+<th>회신</th>
+</tr></thead><tbody>
+<tr>
+<td>신규 기록</td>
+<td><code>기록 완료 · 12/1 첨단현대서비스 11버2233 전면유리 교체 (일지 J20261201-001)</code></td>
+</tr>
+<tr>
+<td>수정</td>
+<td><code>수정 완료 · 12/1 11버2233 작업내용 → 운전석 측면유리 교체 (수정 영웅 12.01 14:20)</code></td>
+</tr>
+<tr>
+<td>삭제</td>
+<td><code>삭제 처리 · 12/1 한성카센터 12가3456 건은 그림자에 보존했습니다 (복구는 총괄만)</code></td>
+</tr>
+<tr>
+<td>값 누락</td>
+<td><code>기록 보류 · 차량번호가 없습니다. 번호 알려주시면 바로 기록할게요.</code></td>
+</tr>
+<tr>
+<td>권한 없음</td>
+<td><code>수정 불가 · 영웅 님이 쓴 기록이라 승근 님은 고칠 수 없습니다.</code></td>
+</tr>
+<tr>
+<td>핸들 미등록</td>
+<td><code>기록 보류 · 등록된 피클 핸들과 달라 확인이 필요합니다. 총괄님께 전달했습니다.</code></td>
+</tr>
+<tr>
+<td>복구 요청</td>
+<td><code>복구는 총괄만 할 수 있습니다. 안상수 님께 부탁해 주세요.</code></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-329">4-5. 영웅·승근 님이 피클을 설치한 직후 — 마무리 체크리스트</h3>
+<ul>
+<li>[ ] 두 사람이 <strong>각자 자기 계정</strong>으로 가입했는지 확인</li>
+<li>[ ] 내 Contacts에 두 사람이 저장돼 있는지 확인 — <strong>저장돼 있어야 내 피클이 답한다</strong> (없으면 그쪽 전언이 답 없이 대기)</li>
+<li>[ ] 두 사람에게 <strong>자기 핸들</strong>을 받아 시트 <code>직원명단_권한</code>의 <code>피클핸들</code> 열에 입력 (예: <code>@…</code>)</li>
+<li>[ ] <code>역할</code> = <code>작성자</code>, <code>작성권한</code> = <code>Y</code> 확인 (<code>비고</code>에 가입일·폰 기종 메모 가능)</li>
+<li>[ ] 땅뚜 비서에게 <strong>4-6 프롬프트</strong> 붙여넣기</li>
+<li>[ ] 테스트① — 영웅 님 피클이 보낸 전언이 <code>작성자=영웅</code>으로 기록되는지</li>
+<li>[ ] 테스트② — <strong>미등록 핸들</strong>(또는 다른 이름)로 온 전언이 <strong>보류</strong>되는지</li>
+<li>[ ] 테스트③ — 승근 님이 영웅 님 기록 수정을 요청했을 때 <strong>거절</strong>되는지</li>
+<li>[ ] 현황판 <code>시트 새로고침</code> 후 달력에 보이는지, 작업자 화면에 관리자 메뉴가 <strong>안 보이는지</strong></li>
+<li>[ ] 두 사람에게 이 가이드 2·3장만 전달 (관리자 키·접속 키는 전달하지 않음)</li>
+</ul>
+<h3 id="sec-342">4-6. 땅뚜 비서에게 붙여넣을 규칙 (한 번만)</h3>
+<div class="code-wrap">
+  <div class="code-bar">
+    <span class="code-lang">text</span>
+    <button class="copy-btn" type="button" onclick="copyCode('code-4', this)">📋 복사하기</button>
+  </div>
+  <pre id="code-4"><code>[보성자동차유리 업무일지 — 접수·반영 규칙으로 기억해 둬]
+
+1. 작업자 피클(영웅·승근)이나 내가 [보성-업무일지]/[보성-업무전달]/[보성-메모] 전언을 보내면
+   아래 순서로 처리해.
+
+2. 발신자 확인(본인인증): 전언을 보낸 피클의 핸들을 확인하고, 시트 &#x27;직원명단_권한&#x27; 탭의
+   &#x27;피클핸들&#x27; 열과 대조해. 핸들이 등록돼 있고 &#x27;작성권한&#x27;이 Y일 때만 그 이름을 작성자로 인정해.
+   - 핸들이 비었거나, 표에 없거나, 다른 사람 것이면 기록하지 말고
+     &quot;등록된 핸들과 달라 기록을 보류했어요. 총괄님 확인이 필요합니다&quot;라고 회신하고 나에게도 알려줘.
+   - 이름은 절대 추측해서 넣지 마. 표에서 확인된 이름만 써.
+
+3. 필수값 검사: 업무일지·예약은 날짜(YYYY-MM-DD)·거래처명·차량번호·작업내용,
+   업무전달은 받는이·전달내용, 메모는 날짜·내용. 빠졌거나 형식이 틀리면 그 항목만 한 번 되물어.
+   지어내지 마.
+
+4. 기록 위치와 값
+   - 업무일지/예약 → &#x27;업무일지&#x27; 탭. 구분=일지 또는 예약(미래 약속), 상태=active,
+     작성자=검증된 이름, 작성시각=지금, ID=J(일지)/R(예약)+YYYYMMDD-001
+   - 업무전달 → &#x27;업무전달&#x27; 탭. 보낸이=검증된 이름, 상태=대기, ID=H+YYYYMMDD-001
+   - 날짜별 메모 → &#x27;날짜별메모&#x27; 탭. ID=M+YYYYMMDD-001
+
+5. 수정·삭제는 그 기록의 작성자 본인 또는 나(총괄)의 요청일 때만 처리해.
+   다른 사람 요청이면 &quot;본인이나 총괄만 가능합니다&quot;라고 회신해.
+   수정은 원본 행을 고치고 수정자·수정시각을 남겨. 새 행을 만들지 마. 작성자는 바꾸지 마.
+
+6. 삭제는 행을 지우지 말고 상태=deleted, 삭제자·삭제시각을 남기고,
+   &#x27;그림자_삭제로그&#x27;에 원본탭·항목ID·날짜·원작성자·원본내용요약·삭제자·삭제시각·복구여부=N으로
+   한 줄 남겨.
+
+7. 복구는 내가 시킬 때만. 상태를 active로(업무전달은 &#x27;대기&#x27;로) 되돌리고 로그의 복구여부=Y로 바꿔.
+
+8. 예약이 실제로 끝났다는 전언이 오면 그 예약 행의 구분을 일지로 바꾸고,
+   날짜를 실제 시공일로, 작업내용을 실제 결과로 고쳐.
+
+9. 작업자에게 주는 회신 형식
+   - 성공: &quot;기록 완료 · 12/1 첨단현대서비스 11버2233 전면유리 교체 (일지 J20261201-001)&quot;
+   - 보류: &quot;기록 보류 · 차량번호가 없습니다. 번호 알려주시면 바로 기록할게요.&quot;
+   - 거절: &quot;수정 불가 · 영웅 님이 쓴 기록이라 승근 님은 고칠 수 없습니다.&quot;
+
+10. 하지 말 것: 필수값 추측, 남의 이름으로 작성자 지정, 표에 없는 핸들로 기록,
+    시트 탭·열 이름 변경, 개인정보(집 주소·연락처·건강 등) 기록.
+
+11. 이 규칙을 기억해 두고 계속 적용해.</code></pre>
+</div>
+<hr>
+<h2 id="sec-345">5. 자주 묻는 것</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>증상</th>
+<th>원인 / 해결</th>
+</tr></thead><tbody>
+<tr>
+<td>피클이 땅뚜에게 보냈는데 <strong>답이 없다</strong></td>
+<td>땅뚜 쪽(안상수 님)이 나를 연락처에 저장하지 않은 상태입니다. 거절이 아니라 <strong>대기</strong>입니다. 저장되면 밀린 전언이 한꺼번에 처리됩니다.</td>
+</tr>
+<tr>
+<td><strong><code>@ahnsangsu1</code> 검색이 안 된다</strong></td>
+<td>핸들 오타(대소문자·숫자)를 확인하세요. 그래도 안 되면 땅뚜가 보낸 <strong>초대 링크</strong>로 들어가면 양쪽 연락처에 자동 저장됩니다.</td>
+</tr>
+<tr>
+<td>기록은 됐는데 <strong>현황판에 안 보인다</strong></td>
+<td>현황판은 시트를 읽어 보여줍니다. 오른쪽 위 <strong><code>시트 새로고침</code></strong>(또는 페이지 새로고침)을 누르세요.</td>
+</tr>
+<tr>
+<td>피클이 <strong>차량번호를 자꾸 묻는다</strong></td>
+<td>번호를 끊어 말했거나 &quot;그 차&quot;처럼 가리켰을 때입니다. &quot;11버2233&quot;처럼 한 번에 말하세요.</td>
+</tr>
+<tr>
+<td><strong>남의 기록</strong>을 고치고 싶다</td>
+<td>그 사람이나 총괄(땅뚜)에게 요청합니다. 본인·총괄만 수정·삭제할 수 있습니다.</td>
+</tr>
+<tr>
+<td>실수로 <strong>삭제</strong>했다</td>
+<td>총괄에게 복구를 부탁하세요. 그림자에 남아 있어 되살릴 수 있습니다(총괄만).</td>
+</tr>
+<tr>
+<td><strong>예약이 지난 날짜</strong>에 남아 있다</td>
+<td>실제 시공이 끝났으면 &quot;그 예약 건 오늘 했어&quot;라고 말해 <code>일지</code>로 바꿉니다.</td>
+</tr>
+<tr>
+<td>웹 화면에 <strong><code>＋ 새 기록</code></strong>이 보인다</td>
+<td>총괄이 서버 연결을 마치면 웹에서도 직접 입력할 수 있게 됩니다. 다만 이 가이드의 기본은 <strong>피클 경유</strong>이고, 어느 쪽이든 같은 시트에 쌓입니다.</td>
+</tr>
+<tr>
+<td>피클이 <strong>사용량 한도</strong>에 걸렸다</td>
+<td>계정별 일일 한도이며 매일 새벽 4시에 초기화됩니다. 급하면 한도 초기화 티켓을 씁니다.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="sec-388">6. 개발자·옵저버용 대조 검증 (문서 ↔ 실제 구현)</h2>
+<p>기획서 v1.2 · 사용설명서 v1.2 · <code>boseong-apps-script.gs</code>(v1.3)와 이 가이드를 대조한 결과입니다.</p>
+<h3 id="sec-390">6-1. 일치 확인</h3>
+<div class="table-wrap"><table><thead><tr>
+<th>항목</th>
+<th>실제 값</th>
+<th>판정</th>
+</tr></thead><tbody>
+<tr>
+<td>탭 이름</td>
+<td><code>업무일지</code> <code>업무전달</code> <code>날짜별메모</code> <code>직원명단_권한</code> <code>그림자_삭제로그</code></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>업무일지 열</td>
+<td>일지ID·구분·날짜·작성자·거래처명·차량번호·작업내용·메모·상태·작성시각·수정자·수정시각·삭제자·삭제시각</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>업무전달 열</td>
+<td>전달ID·날짜·보낸이·받는이·관련차량/거래처·전달내용·상태·작성시각·…</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>날짜별메모 열</td>
+<td>메모ID·날짜·작성자·메모내용·상태·작성시각·…</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>직원명단_권한 열</td>
+<td>이름·역할·피클핸들·작성권한·비고</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>그림자_삭제로그 열</td>
+<td>원본탭·항목ID·날짜·원작성자·원본내용요약·삭제자·삭제시각·복구여부</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>상태값</td>
+<td>일지·메모 <code>active</code>/<code>deleted</code>, 업무전달 <code>대기</code>/<code>확인</code>/<code>완료</code>/<code>deleted</code></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>필수값 검증</td>
+<td>날짜(정규식)·거래처명·차량번호·작업내용 / 받는이·전달내용 / 메모내용</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>권한</td>
+<td>옵저버 쓰기 차단(<code>forbidden_observer</code>), 수정·삭제는 작성자 본인·총괄(<code>mayTouch</code>), 복구는 admin만</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>ID</td>
+<td><code>J/R/H/M</code> + <code>YYYYMMDD</code> + <code>-001</code> (예약은 <code>R</code>)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>삭제</td>
+<td><code>상태=deleted</code> + 삭제자·삭제시각 + 로그 1행</td>
+<td>일치</td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-452">6-2. 어긋나거나 보완이 필요한 부분</h3>
+<ol>
+<li><strong>업무전달 복구 상태</strong> — 기획서 §6-3은 &quot;복구 시 상태를 원래 값으로 되돌리고(업무전달은 이전 상태)&quot;라고 적었지만, <code>restoreRow()</code>는 이전 상태를 저장하지 않아 업무전달을 <strong><code>대기</code>로</strong> 되돌립니다. 이 가이드는 <strong>구현(v1.3) 기준</strong>으로 적었습니다. 기획서 문구를 &quot;업무전달은 <code>대기</code>로 복귀&quot;로 한 줄 고치면 문서끼리 맞습니다.</li>
+<li><strong><code>완료</code>·<code>예약</code>의 위치</strong> — <code>예약</code>은 <code>구분</code> 값이고, <code>완료</code>는 업무전달 <code>상태</code> 값입니다. 기획서 §3·본문에서 상태값처럼 읽히는 곳이 있어, 이 가이드에서는 구분/상태를 나눠 표기했습니다.</li>
+<li><strong>작성자 지정 주의</strong> — 서버는 admin 역할일 때 <code>actor</code>(요청 본문의 이름)를 작성자로 씁니다(<code>callerName</code>). 즉 땅뚜가 관리자 키로 기록하면 <strong>작성자는 땅뚜가 보낸 이름값</strong>이 됩니다. 4-2의 핸들 대조로 검증된 이름만 넣는 규칙이 이 지점을 지켜 줍니다.</li>
+<li><strong>사용설명서 §2-1(&quot;웹은 조회 전용&quot;)</strong> — v1.3은 작업자 웹 직접 입력을 허용하므로 그 문장은 v1.2 기준입니다. 사용설명서 갱신이 필요합니다(이 가이드 5장에 현재 동작을 반영).</li>
+<li><strong>관리자 키 위치</strong> — 기획서 §5·사용설명서 §3-2에 적힌 &quot;화면 파일에 박힌 관리자 키&quot; 방식은 v1.3에서 폐기(스크립트 속성 + 접속 키)입니다. 작업자에게 배포되는 이 가이드에는 <strong>관리자 키·접속 키 값을 넣지 않았습니다</strong>(키는 총괄·개발자만 보관).</li>
+<li><strong>피클 경유 vs 웹 직접 입력</strong> — 현재의 현실적인 경로는 <strong>피클 경유</strong>입니다(Apps Script 배포·사이트 연결은 소유자 계정 작업으로 진행 상태 미확인). 사람별 작업자 키(<code>WORKER_KEYS</code>)를 쓰면 웹에서도 &quot;본인 글만&quot;이 서버에서 확실히 막힙니다. 공용 작업자 키만 쓰면 <code>actor</code> 값에 의존하므로, 피클 경유(핸들 검증)를 기본으로 두는 편이 안전합니다.</li>
+</ol>
+<hr>
+<h3 id="sec-462">문의</h3>
+<ul>
+<li>화면·시트 구조: 개발자·옵저버 <strong>임낙규(말랑)</strong></li>
+<li>권한·운영·복구: 총괄 관리자 <strong>땅뚜</strong>(안상수 님)</li>
+</ul>
+  </main>
+<script>
+function copyCode(id, btn) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  var txt = el.innerText;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(function() { showCopied(btn); }).catch(function() { fallbackCopy(txt, btn); });
+  } else {
+    fallbackCopy(txt, btn);
+  }
+}
+function fallbackCopy(txt, btn) {
+  var ta = document.createElement('textarea');
+  ta.value = txt;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); } catch (e) {}
+  document.body.removeChild(ta);
+}
+function showCopied(btn) {
+  var orig = btn.textContent;
+  btn.textContent = '✅ 복사됨!';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = orig;
+    btn.classList.remove('copied');
+  }, 1800);
+}
+</script>
+</body>
+</html>
